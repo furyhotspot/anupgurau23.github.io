@@ -67,7 +67,7 @@ document.getElementById("rangeForm").addEventListener("submit", function (e) {
     const val2 = parseFloat(document.getElementById("val2").value);
     const val3 = parseFloat(document.getElementById("val3").value);
     const stats = getStats(val1, val2, val3);
-    alert(Min: ${stats.min}, Max: ${stats.max}, Range: ${stats.range});
+    alert(`Min: ${stats.min}, Max: ${stats.max}, Range: ${stats.range}`);
 });
 
 // Mailing List
@@ -81,6 +81,6 @@ mailForm.addEventListener("submit", function (e) {
     const email = document.getElementById("email").value;
     const zip = document.getElementById("zip").value;
 
-    const output = <div><strong>${fname} ${lname}</strong> - ${email} - ${zip}</div>;
+    const output = `<div><strong>${fname} ${lname}</strong> - ${email} - ${zip}</div>`;
     signupResults.innerHTML += output;
 });
